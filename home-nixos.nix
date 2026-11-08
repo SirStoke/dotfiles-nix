@@ -31,7 +31,6 @@ in
         protonvpn-gui
         obsidian
         dropbox
-        vscode-fhs
         flyctl
         clang
         stylua
@@ -42,7 +41,7 @@ in
         appimage-run
         gimp2
       ])
-      ++ (with unstablePkgs; [qbittorrent ghostty claude-code heroic godot])
+      ++ (with unstablePkgs; [qbittorrent ghostty claude-code heroic godot codex paseo opencode])
       ++ (with nix-alien-pkgs; [nix-alien]);
 
     programs.zsh.initExtra =
@@ -143,17 +142,4 @@ in
         margin-left: var(--uc-window-drag-space-pre,0px)
       }
     '';
-
-    xdg.desktopEntries = {
-      cursor = {
-        name = "Cursor";
-        genericName = "Text Editor";
-        comment = "AI-first code editor";
-        exec = "/bin/sh -c \"appimage-run \\\\$HOME/Downloads/Cursor.AppImage\"";
-        icon = "${pkgs.vscode}/share/pixmaps/code.png"; # Using VSCode icon as a placeholder
-        categories = ["Development" "IDE" "TextEditor"];
-        terminal = false;
-        type = "Application";
-      };
-    };
   }
