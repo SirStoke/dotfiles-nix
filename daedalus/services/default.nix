@@ -24,6 +24,7 @@
     ./grafana
     ./ha-api-proxy
     ./hermes-agent
+    ./hermes-agent-planetary
     ./prometheus-exporters
     ./mealie
     ./anisette
